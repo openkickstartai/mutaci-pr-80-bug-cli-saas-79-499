@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mutaci"
+version = "0.1.0"
+description = "PR-level incremental mutation testing engine"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "MutaCI Team", email = "hello@mutaci.dev"}]
+keywords = ["mutation-testing", "code-coverage", "test-quality", "pytest"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Testing",
+    "Programming Language :: Python :: 3",
+]
+dependencies = ["click>=8.0"]
+
+[project.scripts]
+mutaci = "mutaci:cli"
+
+[project.urls]
+Homepage = "https://mutaci.dev"
+Repository = "https://github.com/mutaci/mutaci"
+Pricing = "https://mutaci.dev/pricing"
